@@ -1,0 +1,10 @@
+streamlit>=1.31
+pandas>=2.0
+numpy>=1.24
+pydeck>=0.8.1b0
+altair>=5.0
+requests>=2.31
+scikit-learn>=1.4
+lxml>=5.1
+beautifulsoup4>=4.12
+html5lib>=1.1
